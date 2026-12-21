@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure><type>fa</type><automaton>
+<state id="0" name="S"><x>80</x><y>120</y><initial/></state>
+<state id="1" name="A"><x>260</x><y>120</y></state>
+<state id="2" name="B"><x>460</x><y>120</y></state>
+<state id="6" name="F"><x>460</x><y>390</y><final/></state>
+<transition><from>0</from><to>1</to><read>a</read></transition>
+<transition><from>1</from><to>2</to><read>a</read></transition>
+<transition><from>1</from><to>6</to><read>bbb</read></transition>
+<transition><from>2</from><to>6</to><read>bb+aa*b</read></transition>
+<transition><from>6</from><to>6</to><read>b</read></transition>
+</automaton></structure>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><structure><type>grammar</type>
+<production><left>S</left><right>aA</right></production>
+<production><left>A</left><right>aB</right></production>
+<production><left>A</left><right>bD</right></production>
+<production><left>B</left><right>aC</right></production>
+<production><left>B</left><right>bE</right></production>
+<production><left>C</left><right>aC</right></production>
+<production><left>C</left><right>bF</right></production>
+<production><left>D</left><right>bE</right></production>
+<production><left>E</left><right>bF</right></production>
+<production><left>F</left><right>bF</right></production>
+<production><left>F</left><right></right></production>
+</structure>

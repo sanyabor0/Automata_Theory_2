@@ -28,6 +28,7 @@
   <line x1="150" y1="402" x2="488" y2="402" stroke="#000" stroke-width="0.6"/>
   <text x="319" y="410" font-size="8" text-anchor="middle">тема</text>
 
+  <text x="319" y="435" font-size="14" text-anchor="middle">Вариант 5</text>
   <!-- Преподаватель -->
   <text x="85" y="553" font-size="14">Преподаватель</text>
   <text x="481" y="553" font-size="14" text-anchor="middle">А. С. Кузнецов</text>
