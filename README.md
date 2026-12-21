@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/title_page.png" alt="Титульный лист практической работы №2, вариант 3, А. А. Бородин" width="595">
+  <img src="images/title_page.svg" alt="Титульный лист практической работы №2, вариант 3, А. А. Бородин" width="595">
 </p>
 
 ---
