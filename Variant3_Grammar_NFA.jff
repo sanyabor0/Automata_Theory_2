@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<structure>
+  <type>fa</type>
+  <automaton>
+    <state id="0" name="S">
+      <x>80</x>
+      <y>65</y>
+      <initial />
+    </state>
+    <state id="1" name="A">
+      <x>260</x>
+      <y>65</y>
+    </state>
+    <state id="2" name="B">
+      <x>440</x>
+      <y>65</y>
+    </state>
+    <state id="3" name="C">
+      <x>620</x>
+      <y>65</y>
+    </state>
+    <state id="4" name="D">
+      <x>180</x>
+      <y>240</y>
+    </state>
+    <state id="5" name="E">
+      <x>365</x>
+      <y>240</y>
+    </state>
+    <state id="6" name="F">
+      <x>550</x>
+      <y>240</y>
+    </state>
+    <state id="7" name="T">
+      <x>725</x>
+      <y>240</y>
+      <final />
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>3</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>5</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>6</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>7</to>
+      <read />
+    </transition>
+    <transition>
+      <from>6</from>
+      <to>7</to>
+      <read />
+    </transition>
+  </automaton>
+</structure>
