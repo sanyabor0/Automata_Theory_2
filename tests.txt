@@ -1,0 +1,13 @@
+a
+aa
+aaa
+b
+bb
+bbb
+ab
+aabbb
+aaabbb
+ba
+aaaa
+bbbb
+abab
