@@ -1,0 +1,22 @@
+JFLAP 7.1 — результаты запуска штатных анализаторов LL(1) и SLR(1).
+PNG сохранены из оригинальных Swing-панелей JFLAP напрямую, без рабочего стола.
+Для повторного получения снимков: поместить оригинальный JFLAP7.1.jar в pr5, затем из pr5 выполнить:
+java -Djava.awt.headless=true -cp JFLAP7.1.jar tools/Capture.java
+
+LL1 true
+ll01: a=ix | String successfully parsed! | 26
+ll02: b=-(x+c)*v | String successfully parsed! | 71
+ll03: c=lxxxix+-a | String successfully parsed! | 58
+ll04: d=+b/xl | String successfully parsed! | 45
+ll05: a=iiii | String rejected. | 29
+ll06: a=(b+x | String rejected. | 50
+LR states: 79 augmented: S'→S
+LR table rows: 79 conflicts: 0
+slr01: a=ix;b=42 | String accepted | 46
+slr02: b=-(x+c)*v | String accepted | 55
+slr03: c=42+d;a=xl | String accepted | 58
+slr04: d=+b/10 | String accepted | 38
+slr05: a=iiii;b=2 | String rejected | 8
+slr06: a=2;;b=v | String rejected | 21
+a22c095ddc56b18163e8ebeeef165b3a04cb570f35eb46b96105166e06c99406  pr5-work/JFLAP7.1.jar
+
