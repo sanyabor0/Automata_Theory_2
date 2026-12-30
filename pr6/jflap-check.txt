@@ -1,0 +1,16 @@
+rec01 | input=aaa | Accepted | steps=18 | state=q10 | tape1=□aaa□ | tape2=□a□
+rec02 | input=bbb | Accepted | steps=18 | state=q10 | tape1=□bbb□ | tape2=□b□
+rec03 | input=ababba | Accepted | steps=29 | state=q10 | tape1=□ababba□ | tape2=□ab□
+rec04 | input=abaabaaba | Accepted | steps=40 | state=q10 | tape1=□abaabaaba□ | tape2=□aba□
+rec05 | input=lambda | Rejected | steps=0 | state=q0 | tape1=□ | tape2=□
+rec06 | input=ab | Rejected | steps=2 | state=q2 | tape1=ab□ | tape2=□
+rec07 | input=ababab | Rejected | steps=26 | state=q9 | tape1=□ababab□ | tape2=□ab□
+rec08 | input=aabbaa | Rejected | steps=23 | state=q8 | tape1=□aabbaa□ | tape2=□aa□
+mod01 | input=0 | Accepted | steps=3 | state=q11 | tape1=□0 | tape2=□
+mod02 | input=1 | Accepted | steps=2 | state=q11 | tape1=□1 | tape2=□
+mod03 | input=1111 | Accepted | steps=8 | state=q11 | tape1=□1111 | tape2=□
+mod04 | input=11111 | Accepted | steps=6 | state=q11 | tape1=□□□□□0 | tape2=□
+mod05 | input=1111111 | Accepted | steps=9 | state=q11 | tape1=□□□□□□11 | tape2=□
+mod06 | input=-1 | Accepted | steps=6 | state=q11 | tape1=1111 | tape2=□
+mod07 | input=-11111 | Accepted | steps=7 | state=q11 | tape1=□□□□□□0 | tape2=□
+mod08 | input=-1111111 | Accepted | steps=11 | state=q11 | tape1=□□□□□□111 | tape2=□
